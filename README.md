@@ -166,9 +166,4 @@ python face_recognition/face_recognition.py
 
 ---
 
-## Project Team — Group 12 (`24AIM113` & `24AIM114`)
-
-- **Deepak K** (`25015`)
-- **Hrithick B** (`25049`)
-- **Prajin K** (`25018`)
-- **Shailesh R K** (`25036`)
+ 
