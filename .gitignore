@@ -1,0 +1,25 @@
+# Private Face Dataset & Captured Photos (NEVER commit personal images)
+face_recognition/dataset/*
+!face_recognition/dataset/README.md
+face_recognition/esppics/
+esppics/
+**/person1/
+**/person2/
+
+# Local secrets / credentials
+secrets.h
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
